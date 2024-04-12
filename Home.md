@@ -13,6 +13,6 @@
 3) Use the Scrapy "pipeline" feature to write the data to a new file (https://docs.scrapy.org/en/latest/topics/item-pipeline.html)
 
 ### C) Integrate ScrapeOps to Scrapy
-A) Configure scrapy middlewares and settings to integrate ScrapeOps (https://scrapeops.io/docs/proxy-aggregator/integration-examples/python-scrapy-example/#proxy-middleware)
+1) Configure scrapy middlewares and settings to integrate ScrapeOps (https://scrapeops.io/docs/proxy-aggregator/integration-examples/python-scrapy-example/#proxy-middleware)
 
 
